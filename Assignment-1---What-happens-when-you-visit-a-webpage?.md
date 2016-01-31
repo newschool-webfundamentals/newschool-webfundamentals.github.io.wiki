@@ -6,9 +6,11 @@ Before you start:
 
 
 Resources: 
+- [Learn the Command Line, Codeacademy interactive tutorial](https://www.codecademy.com/learn/learn-the-command-line)
 - [Command Line Cheat Sheet](https://www.git-tower.com/blog/command-line-cheat-sheet/)
+- [Try Git codeschool course](https://www.codeschool.com/courses/try-git)
 - [Git Cheat Sheet](https://www.git-tower.com/blog/git-cheat-sheet/)
 - [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-- [Try Git codeschool course](https://www.codeschool.com/courses/try-git)
+
 
 Due February 11 
