@@ -3,7 +3,8 @@ In 300-500 words, tell me (step-by-step), what happens when you visit a webpage.
 Before you start:
 - Download [git and configure github](https://help.github.com/articles/set-up-git/)
 - Create a [github repository](https://help.github.com/articles/create-a-repo/)
-- 
+
+
 Resources: 
 - [Command Line Cheat Sheet](https://www.git-tower.com/blog/command-line-cheat-sheet/)
 - [Git Cheat Sheet](https://www.git-tower.com/blog/git-cheat-sheet/)
