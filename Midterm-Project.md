@@ -1,4 +1,4 @@
-Students will build and host on GitHub Pages a mock newspaper website. They are required to use HTML and CSS to structure and style a homepage, section and article for the newspaper. Students will be graded based on completion of the requirements, creativity,  hierarchy of information and design. The website must include:
+Students will build and host on GitHub Pages a mock newspaper website. They must use HTML and CSS to structure and style a homepage, section and article for the newspaper. Students will be graded based on completion of the requirements, creativity, hierarchy of information and design. The website must include:
 
 - Homepage
     - Title of newspaper
