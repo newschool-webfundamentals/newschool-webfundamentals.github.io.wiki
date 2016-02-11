@@ -1,4 +1,4 @@
-Create a new git/Github repository for an "About me" website. Build a basic website file and folder structure ***using the command line***, including a css, javascript, and images folder, along with an index.html at the root directory. Once you've created this structure, copy the HTML below and paste it into your "About me" page. We'll be going over what this code means next week, but feel free to incorporate some of your own ideas and flare into the page. This is a baseline to get you started.
+Create a new git and Github repository for an "About me" website. Build a basic website file and folder structure ***using the command line***, including a css, javascript, and images folder, along with an index.html at the root directory. In the README file of the website, post the commands you used to create the basic folder and file structure. Once you've created this structure, copy the HTML below and paste it into your "About me" page. We'll be going over what this code means next week, but feel free to incorporate some of your own ideas and flare into the page. This is a baseline to get you started.
 
 ```html
 <!doctype html>
@@ -21,4 +21,5 @@ Once you've finished your page, add a commit and push it up to your remote repos
 - [Command Line Cheat Sheet](https://www.git-tower.com/blog/command-line-cheat-sheet/)
 - [Try Git CodeSchool course](https://www.codeschool.com/courses/try-git)
 - [Git Cheat Sheet](https://www.git-tower.com/blog/git-cheat-sheet/)
+- [Practice Git](https://github.com/grayghostvisuals/practice-git)
 
