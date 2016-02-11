@@ -1,4 +1,4 @@
-Create a new git and Github repository for an about me website. Build a basic website file and folder structure ***using the command line***, including a css and javascript folder, along with an index.html at the root of the main directory. Within the js folder, create an app.js file. Within the css folder, create a style.css file. In the README file of the repository, post the commands you used to create the basic folder and file structure using the command line.
+Create a new git and Github repository for an about me website. Build a basic website file and folder structure  ***using the command line***, including a css and javascript folder, along with an index.html at the root of the main directory. Within the js folder, create an app.js file. Within the css folder, create a style.css file. In the README file of the repository, post the commands you used to create the basic folder and file structure using the command line.
 
 Folder structure should look like:
 ```
