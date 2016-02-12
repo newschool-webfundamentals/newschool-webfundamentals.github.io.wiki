@@ -5,4 +5,4 @@ Welcome to the web fundamentals wiki! You'll find all of your assignments and ad
 
 ---
 - Assignment 1, due Feb. 11 - [What happens when you visit a webpage?](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-1-----What-happens-when-you-visit-a-webpage%3F)
-- Assignment 2, due Feb. 18 - [Create an 'About me' webpage](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-2,-due-Feb-18----Create-an-'About-me'-webpage)
+- Assignment 2, due Feb. 18 - [Create an 'About me' webpage](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-2,-due-Feb-18----Create-a-basic-file-and-folder-structure-for-a-website)
