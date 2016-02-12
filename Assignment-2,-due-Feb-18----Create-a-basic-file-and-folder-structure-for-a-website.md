@@ -75,10 +75,12 @@ git push origin master
 => Pushes all of your commits to your GitHub repository
 ```
 
-To create a GitHub repository:
+## To get your repo on GitHub:
 - Click "New repository" on GitHub.com
-- Go through the steps
+- Go through the initial setup steps
 - When it prompts you, enter the commands listed under "push an existing repository from the command line"
+- `git add .` (add all of the files you changed)
+- `git commit -m "Message in quotes here"` (commit your changes, take a snapshot!)
 - `git push master` every time you make a commit
 
 ![](http://i.imgur.com/MLjTZ1V.png)
