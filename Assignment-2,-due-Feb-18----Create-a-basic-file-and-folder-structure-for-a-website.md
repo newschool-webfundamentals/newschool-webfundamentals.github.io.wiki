@@ -79,11 +79,11 @@ git push origin master
 - Click "New repository" on GitHub.com
 - Go through the initial setup steps
 - When it prompts you, enter the commands listed under "push an existing repository from the command line"
+![](http://i.imgur.com/MLjTZ1V.png)
 - `git add .` (add all of the files you changed)
 - `git commit -m "Message in quotes here"` (commit your changes, take a snapshot!)
 - `git push master` every time you make a commit
 
-![](http://i.imgur.com/MLjTZ1V.png)
 
 - [Creating Project Pages Manually](https://help.github.com/articles/creating-project-pages-manually/)
 - [Stack overflow explanation of making a gh-pages branch](https://stackoverflow.com/questions/20411849/push-local-master-into-gh-pages-branch-on-github)
