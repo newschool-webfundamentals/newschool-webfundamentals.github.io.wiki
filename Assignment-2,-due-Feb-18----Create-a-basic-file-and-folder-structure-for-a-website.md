@@ -13,6 +13,8 @@ Folder structure should look like:
 ├── README.md
 ```
 
+Here's an [example](https://github.com/aaackerman/new_repo_test) of what this should look like.
+
 Once you've finished making your files, initialize a new github repository. Add your files, then create a commit and push it up to a new remote repository on GitHub. I've included a few references to help you get going below. All notes and slides from last class can be found at the url listed on the main page of this repository.
 
 
