@@ -84,7 +84,7 @@ git push origin master
 ![](http://i.imgur.com/MLjTZ1V.png)
 - `git add .` (add all of the files you changed)
 - `git commit -m "Message in quotes here"` (commit your changes, take a snapshot!)
-- `git push master` every time you make a commit
+- `git push origin master` every time you make a commit
 
 
 - [Creating Project Pages Manually](https://help.github.com/articles/creating-project-pages-manually/)
