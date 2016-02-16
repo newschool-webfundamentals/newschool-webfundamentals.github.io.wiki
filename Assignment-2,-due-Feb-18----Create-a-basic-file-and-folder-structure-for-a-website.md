@@ -80,9 +80,10 @@ git push origin master
 ## To get your repo on GitHub:
 - Click "New repository" on GitHub.com
 - Go through the initial setup steps
+- If you have not done so already, `git init` to initialize your local code repository
 - When it prompts you, enter the commands listed under "push an existing repository from the command line"
 ![](http://i.imgur.com/MLjTZ1V.png)
-- `git add .` (add all of the files you changed)
+- `git add .` (add all of the files you changed, or specify individual files)
 - `git commit -m "Message in quotes here"` (commit your changes, take a snapshot!)
 - `git push origin master` every time you make a commit
 
