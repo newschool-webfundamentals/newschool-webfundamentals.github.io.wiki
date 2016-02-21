@@ -1,7 +1,7 @@
 Welcome to the web fundamentals wiki! You'll find all of your assignments and additional resources posted here.
 
 #### [Midterm Project](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Midterm-Project) - due in class March 3
-#### [Final Project](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Final-Project)
+#### [Final Project](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Final-Project) - due in class May 12
 
 ---
 - Assignment 1, due Feb. 11 - [What happens when you visit a webpage?](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-1-----What-happens-when-you-visit-a-webpage%3F)
