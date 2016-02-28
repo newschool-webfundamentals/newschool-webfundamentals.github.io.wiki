@@ -3,11 +3,13 @@ Students will build and host on GitHub Pages a mock newspaper website. They must
 - Homepage
     - Title of newspaper
     - Navigation bar with sections (NY, politics, opinion, tech, etc.)
+      - One link must lead to the section you build, the others can be dummy links
     - List of articles
 - Section
     - Title of newspaper
     - Title of section
     - Related articles
+      - One article must link to the article you build, the others can be dummy articles
 - Article
     - Headline
     - Byline
