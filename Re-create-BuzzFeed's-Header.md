@@ -1,6 +1,18 @@
+#### What
 ![](https://i.imgur.com/Kje109u.png)
 ![](https://i.imgur.com/vuQa50O.png)
 
+#### How
+- In a new folder, create index.html, style.css and reset.css files.
+- Copy the HTML below and put it in your index.html file
+- Copy the CSS below and put it in your reset.css file
+- Link your reset and style css files to your html, remember to put this code in the head of your file
+- Add the [Add the Montserrat font to your file](https://www.google.com/fonts#UsePlace:use/Collection:Montserrat)
+- Recreate the header by styling the h1 with the monsterrat font, edit the font-weight to make it bold, and change the color to red
+- Change the background of the unordered list to be be grey
+- Use margin and padding to add space to the elements
+
+#### Resources
 ```html
 <!doctype html>
 <html>
