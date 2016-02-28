@@ -3,6 +3,7 @@ Students will reimagine a feature article–to be hosted on their portfolio webs
 - A captivating introduction (hero image, video, etc.)
   - NYTimes - [Rural voters can swing the iowa caucuses](http://www.nytimes.com/interactive/2016/01/28/us/elections/rural-iowa-election.html?_r=0)
   - NPR - [Life after death](http://apps.npr.org/life-after-death/)
+  - http://www.nytimes.com/interactive/2015/09/17/nyregion/st-patricks-cathedral-pope-francis-visit.html
   - NSFP - Lonely, lazy, stoned & broke
 - Written body
 - At least three images
