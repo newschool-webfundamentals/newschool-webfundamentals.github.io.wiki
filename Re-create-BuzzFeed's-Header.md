@@ -1,0 +1,37 @@
+```html
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>BuzzFeed</title>
+  </head>
+  <body>
+    <header>
+      <h1>BuzzFeed</h1>
+      <div class="navbar">
+        <ul>
+          <li>
+            News
+          </li>
+          <li>
+            Video
+          </li>
+          <li>
+            Quizzes
+          </li>
+          <li>
+            Food
+          </li>
+          <li>
+            DIY
+          </li>
+          <li>
+            More
+          </li>
+        </ul>
+      </div>
+    </header>
+  </body>
+</html>
+```
