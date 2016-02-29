@@ -11,4 +11,4 @@ Welcome to the web fundamentals wiki! You'll find all of your assignments and ad
 
 ---
 ##### In-class exercises
-- Warm up, March 3 - [Re-create BuzzFeed's Header](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Re-create-BuzzFeed's-Header)
+- Warm up, March 3 - [Re-create BuzzFeed's Header](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Re-create-BuzzFeed's-Header), draw some rough sketches of what it may look like
