@@ -6,3 +6,4 @@ We're confident with writing HTML & CSS, but we need to practicing reading it. C
   - `git clone https://github.com/newschool-webfundamentals/warm-up-10.git`
 - Type `ls` into your terminal to see what was downloaded
 - Open the files using sublime and fix what is wrong
+- Hint: there are 4 things wrong with the code
