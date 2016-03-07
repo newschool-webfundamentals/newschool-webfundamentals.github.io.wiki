@@ -8,7 +8,7 @@ Welcome to the web fundamentals wiki! You'll find all of your assignments and ad
 - Assignment 1, due Feb. 11 - [What happens when you visit a webpage?](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-1-----What-happens-when-you-visit-a-webpage%3F)
 - Assignment 2, due Feb. 18 - [Create an basic webpage structure](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-2,-due-Feb-18----Create-a-basic-file-and-folder-structure-for-a-website)
 - Assignment 3, due Feb. 25 - [Turn a takeout menu into a webpage](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-3,-due-February-25---Turn-a-takeout-menu-into-a-webpage)
-- Assignment 4, due March 10 - Submit a proposal for your [final project](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Final-Project)
+- Assignment 4, due March 10 - Submit 300-500 a proposal for your [final project](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Final-Project)
 
 ---
 ### In-class exercises
