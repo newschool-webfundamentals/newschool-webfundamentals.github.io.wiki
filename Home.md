@@ -10,7 +10,7 @@ Welcome to the web fundamentals wiki! You'll find all of your assignments and ad
 - Assignment 3, due Feb. 25 - [Turn a takeout menu into a webpage](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-3,-due-February-25---Turn-a-takeout-menu-into-a-webpage)
 - Assignment 4, due March 10 - Submit 300-500 a proposal for your [final project](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Final-Project)
 - Assignment 5, due March 17 - [Make your 'about me' page mobile responsive](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-5---Make-your-about-me---blog-mobile!)
-- Assignment 6, due March 31 - [https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Turn-your-takeout-menu-into-a-Bootstrap-restaurant-website)
+- Assignment 6, due March 31 - [Turn your takeout menu into a Bootstrap restaurant website](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Turn-your-takeout-menu-into-a-Bootstrap-restaurant-website)
 
 ---
 ### In-class exercises
