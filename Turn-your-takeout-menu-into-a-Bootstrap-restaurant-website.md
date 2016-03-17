@@ -1,7 +1,7 @@
 ### Assignment
 Use the code that you made in [assignment 3's](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-3,-due-February-25---Turn-a-takeout-menu-into-a-webpage) takeout menu and expand on it by creating a website for the restaurant that is mobile-responsive, using the [Bootstrap](https://getbootstrap.com/) framework. The website must have:
 
-- A bootstrap navbar
+- A bootstrap [navbar](https://getbootstrap.com/components/#navbar)
 - A grid that changes to display content differently on least two sized screens (phone and desktop). 
 - Two pages
   - Home page
