@@ -5,7 +5,7 @@ This week, we learned about data types, operators, and variables. I want you to 
   - click the 'fork' button on the top right-hand side of the repository's page
   - this will create a copy of the repository on your account
 ![](http://i.imgur.com/hVM9PLA.png)
-- Clone the copied repo (e.g. `git clone git@github.com:username/lab-31.git`) 
+- Clone the copied repo (e.g. `git clone http://git@github.com:username/lab-31.git`) 
 - This will copy the files to your computer
 - Try your best to complete the two broken calculators based on what you can see working in the two complete calculators
 - `git add .` and `git commit -m "Changes"` your changes
