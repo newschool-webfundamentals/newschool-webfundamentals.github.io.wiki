@@ -12,6 +12,7 @@ Welcome to the web fundamentals wiki! You'll find all of your assignments and ad
 - Assignment 5, due March 17 - [Make your 'about me' page mobile responsive](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-5---Make-your-about-me---blog-mobile!)
 - Assignment 6, due March 31 - [Turn your takeout menu into a Bootstrap restaurant website](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Turn-your-takeout-menu-into-a-Bootstrap-restaurant-website)
 - Assignment 7, due April 7 - [Explain JavaScript vs jQuery, and an interaction on a webpage](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-7---Explain-JavaScript-vs-jQuery,-and-an-interaction-on-a-webpage)
+- Assignment 8, due April 14 - [Complete the calculator lab](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-8,-due-April-14---Complete-the-calculator-lab)
 
 ---
 ### In-class exercises
