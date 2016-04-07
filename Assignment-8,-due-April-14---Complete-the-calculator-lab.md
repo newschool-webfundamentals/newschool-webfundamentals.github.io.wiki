@@ -11,5 +11,7 @@ This week, we learned about data types, operators, and variables. I want you to 
 - `git push origin master`
 - Now, your forked and cloned repository should be up to date with your changes
 
+![](http://i.imgur.com/hVM9PLA.png)
+
 If you feel stuck, here's a 3 minute tutorial on how to fork and clone a repository 
 https://www.youtube.com/watch?v=_jGUFpWYm60
