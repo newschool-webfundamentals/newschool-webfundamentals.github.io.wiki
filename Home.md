@@ -13,7 +13,7 @@ Welcome to the web fundamentals wiki! You'll find all of your assignments and ad
 - Assignment 6, due March 31 - [Turn your takeout menu into a Bootstrap restaurant website](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Turn-your-takeout-menu-into-a-Bootstrap-restaurant-website)
 - Assignment 7, due April 7 - [Explain JavaScript vs jQuery, and an interaction on a webpage](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-7---Explain-JavaScript-vs-jQuery,-and-an-interaction-on-a-webpage)
 - Assignment 8, due April 14 - [Complete the calculator lab](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-8,-due-April-14---Complete-the-calculator-lab)
-- Assignment 9, due April 21 - [Create a webpage that evaluates a user's input]()
+- Assignment 9, due April 21 - [Create a webpage that evaluates a user's input](https://github.com/newschool-webfundamentals/newschool-webfundamentals.github.io/wiki/Assignment-9,-due-April-21---Create-a-webpage-that-evaluates-a-user's-input)
 
 ---
 ### In-class exercises
