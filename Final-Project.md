@@ -15,5 +15,6 @@ Students will reimagine a feature article–to be hosted on their portfolio webs
   - don't forget your meta tag!
 - Should incorporate a grid system (Bootstrap, materialize) to make site mobile-responsive 
 - Should use at least one element of jQuery
+- Should be hosted github pages account
 
 Suggested articles will be provided, though students are encouraged to submit pre-written pieces.
