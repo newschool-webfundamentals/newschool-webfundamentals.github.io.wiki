@@ -3,14 +3,17 @@
 ![](https://i.imgur.com/vuQa50O.png)
 
 #### How
-- In a new folder, create index.html, style.css and reset.css files.
-- Copy the HTML below and put it in your index.html file
-- Copy the CSS below and put it in your reset.css file
-- Link your reset and style css files to your html, remember to put this code in the head of your file
+1. In a new folder, create index.html, style.css and reset.css files.
+2. Copy the HTML below and put it in your index.html file
+3. Copy the CSS below and put it in your reset.css file
+4. [Link](https://www.w3schools.com/tags/tag_link.asp) your reset and empty style css files to your html, remember to put this code in the head of your file. The reset link should come first, followed by the style link.
+5. Recreate the header by styling the h1. Change the color to red and the font-wight to be bold.
+6. Change the background of the unordered list to be be grey
+7. Change the list items to display inline
+8. Use margin and padding to add space between the list items
+
+### Bonus
 - Add the [Add the Montserrat font to your file](https://www.google.com/fonts#UsePlace:use/Collection:Montserrat)
-- Recreate the header by styling the h1 with the monsterrat font, edit the font-weight to make it bold, and change the color to red
-- Change the background of the unordered list to be be grey
-- Use margin and padding to add space to the elements
 
 #### Resources
 ```html
